@@ -1,6 +1,6 @@
 # Localization ASP.NET Core Sample
 
-Implements an ASP.NET Core 3.1 Razor Pages app with localization.
+Implements an ASP.NET Core Razor Pages app with localization. Updated for .NET 10 with minimal hosting; see the walkthrough: [ASP.NET Core Localization Jump Start](https://khalidabuhakmeh.com/posts/aspdotnet-core-localization-jump-start/).
 
 It supports English, German, and Japanese.
 
